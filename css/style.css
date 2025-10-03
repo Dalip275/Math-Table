@@ -1,0 +1,46 @@
+body {
+    width: 100%;
+    background-color: #002068;
+    padding:25px;
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 12px;
+    font-family: 'Segoe UI',sans-serif;
+}
+h3{
+    color: white;
+    display: inline-block;
+    font-size:30px;
+
+}
+#showarea table {
+    width:100%;
+    border-collapse: collapse;
+    font-size: 2rem;
+    margin: 0 auto; 
+    background-color: #5f5e5e83;
+    border: 2px solid #ff78bc;
+    border-radius: 8px;
+}
+#showarea table th {
+    background-color: #ff0088;
+    color: rgb(255, 0, 0);
+    padding: 12px;
+    border-bottom: 2px solid #ff69b4;
+}
+
+#showarea table td {
+    padding: 10px;
+    border-bottom: 1px solid #ff69b4;
+    color: #ffffff;
+    text-align: center;
+}
+
+#showarea table tr:hover td {
+    background-color: #ff0066;
+    color: #fff;
+}
+
+#showarea table td {
+    border-bottom: none;
+}
